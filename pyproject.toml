@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "sidh"
+version = "0.1.0"
+description = "Source-grounded spreadsheet task harness and guarded optimization research prototype"
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1,<4"]
+[project.scripts]
+sidh = "sidh.cli:main"
+[tool.setuptools.packages.find]
+include = ["sidh*"]

@@ -1,0 +1,35 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.secrets/
+**/*api_key*
+*.pem
+*.key
+.venv/
+venv/
+
+# Generated data and execution artifacts
+runs/
+data/
+work/
+outputs/
+*.xlsx
+*.xls
+*.csv
+*.jsonl
+*.zip
+*.tar
+*.tar.gz
+*.log
+
+# Python build and test artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
